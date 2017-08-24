@@ -1,0 +1,1 @@
+sudo apt-get purge -yf dokku nginx nginx-common docker-engine herokuish && sudo apt autoremove -yf && sudo rm -rf /var/lib/dokku/ /home/dokku/ /usr/bin/dokku /var/www/html/
